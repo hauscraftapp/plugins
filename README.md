@@ -3,7 +3,8 @@
 HausCraft builds houses in 3D from a conversation: walls, roofs, rooms, decks and lots, every piece sized, with a materials takeoff. This repository packages its remote MCP server, `https://hauscraft.app/mcp` (streamable HTTP, OAuth 2.1 sign-in when your own properties are asked for), for AI app marketplaces.
 
 - `antigravity/`: the Google Antigravity plugin.
-- `grok/`: the Grok Build plugin.
+- `grok/`: the Grok Build plugin, listed by `.cursor-plugin/marketplace.json`.
+- `gemini-extension.json`: the Gemini CLI extension (`gemini extensions install https://github.com/hauscraftapp/plugins`).
 - `server.json`: its entry in the MCP Registry, `app.hauscraft/hauscraft`.
 
 Calculators and building from walls work without an account. Signed in, HausCraft keeps your properties: change any part of a building by asking, build a house from a floor plan picture, count its materials, and see it in 3D.

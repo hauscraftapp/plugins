@@ -1,0 +1,8 @@
+{
+  "name": "hauscraft",
+  "version": "1.0.0",
+  "description": "Design and build houses in 3D from a conversation: walls, roofs, rooms, decks and lots, every piece sized, with a materials takeoff.",
+  "mcpServers": {
+    "hauscraft": { "httpUrl": "https://hauscraft.app/mcp" }
+  }
+}

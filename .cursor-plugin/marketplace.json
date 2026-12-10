@@ -1,0 +1,8 @@
+{
+  "name": "hauscraft",
+  "owner": { "name": "HausCraft", "email": "support@hauscraft.app" },
+  "metadata": { "description": "HausCraft's plugins: build houses in 3D from a conversation." },
+  "plugins": [
+    { "name": "hauscraft", "source": "grok", "description": "Design and build houses in 3D from a conversation: walls, roofs, rooms, decks and lots, every piece sized, with a materials takeoff." }
+  ]
+}

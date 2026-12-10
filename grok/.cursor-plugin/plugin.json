@@ -1,7 +1,7 @@
 {
   "name": "hauscraft",
   "description": "Design and build houses in 3D from a conversation: walls, roofs, rooms, decks and lots, every piece sized, with a materials takeoff.",
-  "version": "3.0.0",
+  "version": "1.0.0",
   "author": {
     "name": "Spencer Finnell",
     "email": "support@hauscraft.app"

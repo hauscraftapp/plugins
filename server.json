@@ -1,0 +1,13 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "app.hauscraft/hauscraft",
+  "title": "HausCraft",
+  "description": "Builds houses in 3D: walls, roofs, rooms and lots, every piece sized, with material takeoffs.",
+  "version": "3.0.0",
+  "websiteUrl": "https://hauscraft.app/",
+  "icons": [
+    { "src": "https://hauscraft.app/logo/mark-512.png", "mimeType": "image/png", "sizes": ["512x512"] },
+    { "src": "https://hauscraft.app/logo/mark-48.svg", "mimeType": "image/svg+xml", "sizes": ["any"] }
+  ],
+  "remotes": [{ "type": "streamable-http", "url": "https://hauscraft.app/mcp" }]
+}

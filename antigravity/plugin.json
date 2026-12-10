@@ -1,0 +1,25 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "hauscraft",
+  "displayName": "HausCraft",
+  "description": "Build houses in 3D: walls, roofs, rooms, decks and lots, every piece sized, with a materials takeoff, kept on your HausCraft account.",
+  "version": "3.0.0",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "HausCraft: frame a 16 by 12 ft deck, 30 inches off the ground, against my house, and show me what to buy.",
+    "HausCraft, make me a new property with a three-bedroom ranch house and show it in 3D.",
+    "Add a covered porch across the front of my house and show me how it looks now."
+  ],
+  "author": {
+    "name": "Spencer Finnell",
+    "url": "https://hauscraft.app/"
+  },
+  "homepage": "https://hauscraft.app/",
+  "repository": "https://github.com/hauscraftapp/plugins",
+  "keywords": [
+    "house",
+    "design",
+    "3d",
+    "construction"
+  ]
+}

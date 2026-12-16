@@ -2,6 +2,7 @@
 
 HausCraft builds houses in 3D from a conversation: walls, roofs, rooms, decks and lots, every piece sized, with a materials takeoff. This repository packages its remote MCP server, `https://hauscraft.app/mcp` (streamable HTTP, OAuth 2.1 sign-in when your own properties are asked for), for AI app marketplaces.
 
+- `claude/`: the Claude plugin, listed by `.claude-plugin/marketplace.json` (`/plugin install hauscraft --marketplace hauscraftapp/plugins`).
 - `antigravity/`: the Google Antigravity plugin.
 - `grok/`: the Grok Build plugin, listed by `.cursor-plugin/marketplace.json`.
 - `openai/`: the ChatGPT and Codex plugin, zipped as `hauscraft-openai.zip` on each [release](https://github.com/hauscraftapp/plugins/releases).

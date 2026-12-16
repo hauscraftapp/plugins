@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "hauscraft": {
+      "type": "http",
+      "url": "https://hauscraft.app/mcp"
+    }
+  }
+}

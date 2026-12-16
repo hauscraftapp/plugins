@@ -51,25 +51,25 @@
             {
               "description": "A building from its walls",
               "prompt": "Build a 24 by 30 ft garage with a 5 in 12 gable roof and an overhead door.",
-              "tools_triggered": "guide, build",
+              "tools_triggered": "guide, preview_building",
               "expected_behavior": "Answers every piece sized and shows the garage in 3D. Nothing is stored."
             },
             {
               "description": "A new property",
               "prompt": "Make me a new property called Lake House with a small cabin to start from.",
-              "tools_triggered": "new_property, show_property",
+              "tools_triggered": "create_property, show_property",
               "expected_behavior": "Asks to sign in if not, makes the property, and shows it in 3D with its editor link."
             },
             {
               "description": "Change a kept house",
               "prompt": "On Lake House, add a 10 by 12 ft deck off the back wall.",
-              "tools_triggered": "list_properties, get_buildings, draw, get_picture",
+              "tools_triggered": "list_properties, get_buildings, draw_geometry, render_view",
               "expected_behavior": "Draws the deck at the back wall, checks it with a picture, and says what changed."
             },
             {
               "description": "What it takes",
               "prompt": "How much lumber does the cabin on Lake House take?",
-              "tools_triggered": "get_buildings, get_figured",
+              "tools_triggered": "get_buildings, get_material_takeoff",
               "expected_behavior": "Answers the lumber, sheets and roofing counted by record, with no prices."
             }
           ],

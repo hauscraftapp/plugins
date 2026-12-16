@@ -4,6 +4,7 @@ HausCraft builds houses in 3D from a conversation: walls, roofs, rooms, decks an
 
 - `antigravity/`: the Google Antigravity plugin.
 - `grok/`: the Grok Build plugin, listed by `.cursor-plugin/marketplace.json`.
+- `openai/`: the ChatGPT and Codex plugin, zipped as `hauscraft-openai.zip` on each [release](https://github.com/hauscraftapp/plugins/releases).
 - `gemini-extension.json`: the Gemini CLI extension (`gemini extensions install https://github.com/hauscraftapp/plugins`).
 - `server.json`: its entry in the MCP Registry, `app.hauscraft/hauscraft`.
 

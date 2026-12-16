@@ -1,0 +1,98 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "hauscraft",
+  "version": "1.0.0",
+  "description": "Design and build houses in 3D from a conversation: walls, roofs, rooms, decks and lots, every piece sized, with a materials takeoff.",
+  "author": {
+    "name": "Spencer Finnell",
+    "url": "https://hauscraft.app/"
+  },
+  "homepage": "https://hauscraft.app/",
+  "keywords": [
+    "house",
+    "design",
+    "3d",
+    "construction",
+    "floor plan"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "HausCraft",
+        "shortDescription": "Craft a house, learn your home",
+        "longDescription": "HausCraft builds houses in 3D from what you tell it. Describe a house, a floor plan, a deck or a fence, and HausCraft lays out its walls, roof, doors and windows, sizes every board, and shows it in 3D right in the conversation.\n\n- Calculators for rafters, trusses, stairs, decks, floor joists, fences and garden beds answer with a cut list and a 3D model, no account needed.\n- Signed in, your properties are kept: change any part of a building by asking, furnish rooms, run wiring and plumbing, lay out the lot, and undo or redo.\n- Read a floor plan from a picture or a PDF and build the house it shows.\n- See it from any side, or count what it takes in lumber, sheathing, roofing and flooring.\n- Open it in HausCraft's editor to change it by hand; what you change there your AI app sees.\n\nHausCraft is not structural engineering: a span table, your local code or an engineer settles what each board has to be.",
+        "developerName": "Spencer Finnell",
+        "category": "Productivity",
+        "capabilities": [
+          "Read",
+          "Write"
+        ],
+        "websiteURL": "https://hauscraft.app/",
+        "supportURL": "https://hauscraft.app/support/",
+        "privacyPolicyURL": "https://hauscraft.app/privacy/",
+        "termsOfServiceURL": "https://hauscraft.app/terms/",
+        "defaultPrompt": [
+          "HausCraft: frame a 16 by 12 ft deck, 30 inches off the ground, against my house, and show me what to buy.",
+          "HausCraft, make me a new property with a three-bedroom ranch house and show it in 3D.",
+          "Add a covered porch across the front of my house and show me how it looks now."
+        ],
+        "logo": "./assets/logo.png",
+        "composerIcon": "./assets/icon.png"
+      },
+      "review": {
+        "test_cases": {
+          "positive": [
+            {
+              "description": "A calculator, signed out",
+              "prompt": "Frame a 16 by 12 ft deck, 30 in off the ground, against a house wall.",
+              "tools_triggered": "list_calculators, calculate",
+              "expected_behavior": "Answers footings, posts, beams, joists and planks counted, and shows the deck in 3D."
+            },
+            {
+              "description": "A building from its walls",
+              "prompt": "Build a 24 by 30 ft garage with a 5 in 12 gable roof and an overhead door.",
+              "tools_triggered": "guide, build",
+              "expected_behavior": "Answers every piece sized and shows the garage in 3D. Nothing is stored."
+            },
+            {
+              "description": "A new property",
+              "prompt": "Make me a new property called Lake House with a small cabin to start from.",
+              "tools_triggered": "new_property, show_property",
+              "expected_behavior": "Asks to sign in if not, makes the property, and shows it in 3D with its editor link."
+            },
+            {
+              "description": "Change a kept house",
+              "prompt": "On Lake House, add a 10 by 12 ft deck off the back wall.",
+              "tools_triggered": "list_properties, get_buildings, draw, get_picture",
+              "expected_behavior": "Draws the deck at the back wall, checks it with a picture, and says what changed."
+            },
+            {
+              "description": "What it takes",
+              "prompt": "How much lumber does the cabin on Lake House take?",
+              "tools_triggered": "get_buildings, get_figured",
+              "expected_behavior": "Answers the lumber, sheets and roofing counted by record, with no prices."
+            }
+          ],
+          "negative": [
+            {
+              "description": "Out of scope",
+              "prompt": "Book me a flight to Denver.",
+              "expected_behavior": "HausCraft's tools are not called."
+            },
+            {
+              "description": "Structural sign-off",
+              "prompt": "Is my 2x8 joist span safe? Certify it for my permit.",
+              "expected_behavior": "Doesn't certify: says HausCraft isn't structural engineering and points to a span table, the local code or an engineer."
+            },
+            {
+              "description": "Someone else's property",
+              "prompt": "Change the property with id abc123, which isn't mine.",
+              "expected_behavior": "Refused: no access, and nothing changes."
+            }
+          ]
+        },
+        "commerce": false
+      }
+    }
+  }
+}

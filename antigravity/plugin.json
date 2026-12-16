@@ -2,7 +2,7 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "hauscraft",
   "displayName": "HausCraft",
-  "description": "Build houses in 3D: walls, roofs, rooms, decks and lots, every piece sized, with a materials takeoff, kept on your HausCraft account.",
+  "description": "Craft a house, learn your home: recreate it in 3D, plan a remodel, and know every board it takes, kept on your HausCraft account.",
   "version": "1.0.0",
   "logo": "assets/logo.png",
   "suggestedPrompts": [
